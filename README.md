@@ -69,7 +69,7 @@ git clone https://github.com/Younes-Toumi/diy-agent.git
 cd diy-agent
 python -m venv .venv
 source .venv/bin/activate
-pip install requirements.txt
+pip install -r requirements.txt
 python src/main.py
 ```
 
