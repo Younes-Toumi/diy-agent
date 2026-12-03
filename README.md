@@ -22,7 +22,7 @@ A pure local implementation from scratch of an AI-agent using python and ollama.
 2. Assistant looks for matching tools (`name: ...`)
 3. Request to call tools with arguemnts (`arguments: ...`)
 4. Tool return result: (`result: ...`)
-5. Assistant formulate response back: (`assistant: ...`)
+5. Assistant formulate response back + explains: (`assistant: ...`)
 <p align="center">
     <img src="assets/diy_agent_asset.png" 
     alt="usage example of diy-agent"
