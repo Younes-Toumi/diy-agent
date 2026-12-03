@@ -1,0 +1,4 @@
+ollama
+scipy
+numpy
+matplotlib
